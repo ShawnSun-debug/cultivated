@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting · CultivatED</title>
+<script>
+  // 保留原路径与锚点，跳到新域名的同一页
+  var p = location.pathname.replace(/^\/cultivated/, "") || "/";
+  location.replace("https://poly-asj-cultivated.github.io/cultivated" + p + location.search + location.hash);
+</script>
+</head>
+<body style="font:16px/1.6 system-ui;padding:24px">
+<p>页面已迁移，正在跳转… 若没有自动跳转，请打开
+<a href="https://poly-asj-cultivated.github.io/cultivated/">新地址</a>。</p>
+</body>
+</html>
